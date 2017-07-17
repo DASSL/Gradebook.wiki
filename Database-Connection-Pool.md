@@ -18,6 +18,7 @@ This is a **draft design document** to use a database connection pool in the web
    - Add field `Email` to table `Instructor`: make it unique and permit `NULL` (for now)
    - Create table `User (Email VARCHAR(256) NOT NULL PRIMARY KEY, pwd VARCHAR, IsManager BOOLEAN DEFAULT FALSE)` 
    - `User.pwd` is either a password hash or an encrypted password: see module [pgcrypto](https://www.postgresql.org/docs/9.6/static/pgcrypto.html) or [chpass](https://www.postgresql.org/docs/9.6/static/chkpass.html)
+   - There are many, many ways to store passwords and authenticate users, but the scheme outlined here is a start
    - `User.Email` could reference `Instructor.Email`, but that imposes an order of row creation: highly likely user record is created **after** instructor record is created (via `importOpenClose`)
    - `User.IsManager` denotes if user is a manager: an instructor could additionally be a "manager"
    - Many other fields possible in table `User` (CanLogin, LastLogin, etc.), but ignore for now
