@@ -1,10 +1,11 @@
-This is a draft design document to use a database connection pool in the web server:
+This is a **draft design document** to use a database connection pool in the web server:
 
 ## In the DBMS
 
-- For now skip permissions, privileges, etc. 
-- Let any user connect, read, write, and execute
-- Can later apply knowledge from ClassDB with relative ease 
+- Permissions
+   - For now skip permissions, privileges, etc. 
+   - Let any user connect, read, write, and execute
+   - Can later apply knowledge from ClassDB with relative ease 
 
 - Create a script initializeDB.sql
    - Create the Gradebook schema
@@ -39,4 +40,4 @@ This is a draft design document to use a database connection pool in the web ser
    - If user is both manager and instructor (a numeric ID is returned), ask which role user wants to play: permit either manager or instructor
 - In the main page:
    - If user is instructor (only or user chose instructor role), hide instructor field: use fixed instructor ID in REST calls
-   - If user is manager (only or user chose manager role), show an instructor drop down populated with all instructors
+   - If user is manager (only or user chose manager role), show an instructor drop down populated with all instructors; use ID of selected instructor in REST calls
