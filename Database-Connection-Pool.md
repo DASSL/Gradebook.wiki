@@ -4,14 +4,14 @@ This is a **draft design document** to use a database connection pool in the web
 
 - Permissions
    - For now skip permissions, privileges, etc. 
-   - Let any user connect, read, write, and execute
+   - Let any user connect, read, write, and execute anything
    - Can later apply knowledge from ClassDB with relative ease 
 
-- Create a script initializeDB.sql
-   - Create the Gradebook schema
-   - Create server roles `Gradebook_User` (with NOLOGIN)
-   - Create a user (that is, a server role with LOGIN) named `WebApp` (tentative name)
-   - Make user `WebApp` member of `Gradebook_User`
+- Create a script `initializeDB.sql`
+   - Create the `Gradebook` schema
+   - Create server roles `Gradebook_User` (with `NOLOGIN`)
+   - Create a user (that is, a server role with `LOGIN`) named `WebApp` (tentative name)
+   - Make user `WebApp` a member of `Gradebook_User`
 
 - User management
    - Gradebook users will NOT be server roles; instead they use a proxy "app user" such as `WebApp` to use the DB 
