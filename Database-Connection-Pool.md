@@ -32,7 +32,7 @@ This is a **draft design document** to use a database connection pool in the web
 - Receive user e-mail address and password from client and authenticate user against a row in the table `User`
    - If authenticated, return value from fields IsManager and InstructorID if user is also an instructor (check email against `Instructor` table: can optimize by using computed field, but later)
 
-- Add REST entry point `/instructor` to return value from DB function `getInstructors`
+- Add REST entry point `/instructor` to return the result of calling the DB function `getInstructors()`
 
 ## In the web client
 - Create a login screen
