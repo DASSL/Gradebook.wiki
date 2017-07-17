@@ -4,7 +4,7 @@ This is a **draft design document** to maintain sessions in the web server:
 
 - Ideally, do not want to use client-side cookies, but ok to use them in the initial implementation
    - Not using cookies means a "session ID" needs to be sent back and forth in each interaction, but that is OK
-   - Session IDs make book marking difficult, but we don't expect many pages in Gradebook
+   - Session IDs can make book-marking difficult in browsers, but we don't expect many pages in Gradebook
 
 - Want the simplest server-side solution that is effective and maintainable
    - Reuse a solution that exists: see [express-session](https://github.com/expressjs/session)
