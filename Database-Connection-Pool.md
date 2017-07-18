@@ -32,7 +32,7 @@ This is a **draft design document** (and part implementation notes) to use a dat
    - There are many, many ways to store passwords and authenticate users, but the scheme outlined here is a start
    - `User.Email` could reference `Instructor.Email`, but that imposes an order of row creation: highly likely user record is created **after** instructor record is created (via `importOpenClose`)
    - `User.IsManager` denotes if user is a manager: an instructor could additionally be a "manager"
-   - Many other fields possible in table `User` (CanLogin, LastLogin, etc.), but ignore for now
+   - Many other fields possible in table `User` (`CanLogin`, `LastLogin`, and so on), but ignore for now
 
 - Add function `getInstructors()` to return name and ID of all instructors associated with a section
 
