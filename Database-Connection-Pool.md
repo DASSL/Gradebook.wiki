@@ -40,7 +40,7 @@ This is a **draft design document** (and part implementation notes) to use a dat
 
 - Create all DB connections with the user WebApp
 - Use a connection pool manager such as [node-pg-pool](https://github.com/brianc/node-pg-pool) to create a pool
-   - As much as possible, use the helper method [query](https://github.com/brianc/node-pg-pool/blob/master/README.md) to execute queries: this approach simplifies pool management greatly
+   - Strive to use the helper method [query](https://github.com/brianc/node-pg-pool/blob/master/README.md) to keep code simple
 - Receive user e-mail address and password from client and authenticate user against a row in the table `User`
    - If authenticated, return value from fields IsManager and InstructorID if user is also an instructor (check email against `Instructor` table: can optimize by using computed field, but later)
 
