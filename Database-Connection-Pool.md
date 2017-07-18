@@ -51,5 +51,5 @@ This is a **draft design document** (and part implementation notes) to use a dat
    - Accept user e-mail address and password
    - If user is both manager and instructor (a numeric ID is returned), ask which role user wants to play: permit either manager or instructor
 - In the main page:
-   - If user is instructor (only or chose instructor role), hide instructor field: use fixed instructor ID in REST calls
+   - If user is instructor (only or chose instructor role), hide instructor field: use the same instructor ID in all REST calls in this session
    - If user is manager (only or chose manager role), show an instructor drop down populated with all instructors; use ID of selected instructor in REST calls
