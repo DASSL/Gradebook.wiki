@@ -27,8 +27,8 @@ This is a **draft design document** (and part implementation notes) to use a dat
 - User management
    - Gradebook users will NOT be server roles; instead they use a proxy "app user" such as `WebApp` to use the DB 
    - Add field `Email` to table `Instructor`: make it unique and permit `NULL` (for now)
-   - Create table `User (Email VARCHAR(256) NOT NULL PRIMARY KEY, pwd VARCHAR, IsManager BOOLEAN DEFAULT FALSE)` 
-   - `User.pwd` is either a password hash or an encrypted password: see module [pgcrypto](https://www.postgresql.org/docs/9.6/static/pgcrypto.html) or [chpass](https://www.postgresql.org/docs/9.6/static/chkpass.html)
+   - Create table `User (Email VARCHAR(256) NOT NULL PRIMARY KEY, password VARCHAR, IsManager BOOLEAN DEFAULT FALSE)` 
+   - `User.password` is either a password hash or an encrypted password: see module [pgcrypto](https://www.postgresql.org/docs/9.6/static/pgcrypto.html) or [chpass](https://www.postgresql.org/docs/9.6/static/chkpass.html)
    - There are many, many ways to store passwords and authenticate users, but the scheme outlined here is a start
    - `User.Email` could reference `Instructor.Email`, but that imposes an order of row creation: highly likely user record is created **after** instructor record is created (via `importOpenClose`)
    - `User.IsManager` denotes if user is a manager: an instructor could additionally be a "manager"
