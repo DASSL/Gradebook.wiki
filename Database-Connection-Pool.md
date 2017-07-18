@@ -1,4 +1,15 @@
-This is a **draft design document** to use a database connection pool in the web server:
+This is a **draft design document** (and part implementation notes) to use a database connection pool in the web server.
+
+## Considerations
+
+- A connection pool is simply a collection of database connection objects that are already authenticated with the DBMS
+- A DBMS-authenticated connection object is immutable and is particular to the triple (server, DB, user)
+- The same connection object may be used to execute different queries, but one query at a time
+- A connection pool permits the application to engage a connection object currently unused, use it to execute one or more queries or transactions, and disengage the connection object
+- A connection object should be engaged for as short a duration as possible: engaged just before a query is to be executed and disengaged immediately after query execution
+- Because a DB-authenticated connection object is particular to the triple (server, DB, user), a pool's utility is increased if the application uses the same combination of server, DB, and user to execute all its queries
+   - A different connection pool is required for each distinct combination of server, DB, and user
+   - Applications typically use a proxy "application" role/user to connect to the DBMS to perform all queries, so a single connection pool with a larger number of connection objects in the pool.
 
 ## In the DBMS
 
