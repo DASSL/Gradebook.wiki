@@ -20,9 +20,8 @@ This is a **draft design document** (and part implementation notes) to use a dat
 
 - Create a script `initializeDB.sql`
    - Create the `Gradebook` schema
-   - Create server roles `Gradebook_User` (with `NOLOGIN`)
    - Create a user (that is, a server role with `LOGIN`) named `WebApp` (tentative name)
-   - Make user `WebApp` a member of `Gradebook_User`
+   - Optional for now: create a server role `Gradebook_User` (with `NOLOGIN`) and make user `WebApp` a member of `Gradebook_User`
 
 - User management
    - Gradebook users will NOT be server roles; instead they use a proxy "app user" such as `WebApp` to use the DB 
