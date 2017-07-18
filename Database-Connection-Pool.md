@@ -34,7 +34,7 @@ This is a **draft design document** (and part implementation notes) to use a dat
    - `User.IsManager` denotes if user is a manager: an instructor could additionally be a "manager"
    - Many other fields possible in table `User` (CanLogin, LastLogin, etc.), but ignore for now
 
-- Add function getInstructors() to return name and ID of all instructors associated with a section
+- Add function `getInstructors()` to return name and ID of all instructors associated with a section
 
 ## In the web server
 
