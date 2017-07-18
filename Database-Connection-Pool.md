@@ -9,7 +9,7 @@ This is a **draft design document** (and part implementation notes) to use a dat
 - A connection object should be engaged for as short a duration as possible: engaged just before a query is to be executed and disengaged immediately after query execution
 - Because a DB-authenticated connection object is particular to the triple (server, DB, user), a pool's utility is increased if the application uses the same combination of server, DB, and user to execute all its queries
    - A different connection pool is required for each distinct combination of server, DB, and user
-   - Applications typically use a proxy "application" role/user to connect to the DBMS to perform all queries, so a single connection pool with a larger number of connection objects in the pool.
+   - Applications typically use a proxy "application" role/user to connect to the DBMS to perform all queries, so they can maintain just a single connection pool with a larger number of connection objects in the pool.
 
 ## In the DBMS
 
