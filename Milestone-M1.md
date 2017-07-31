@@ -1,4 +1,4 @@
-This page lists the goals for Milestone M1. Completing the milestone is expected to cause a release of version `0.1.0`.
+This page lists the goals for Milestone M1. Tasks completed in this milestone are expected to contribute to release/version `0.1.0`.
 
 ## Database
 
