@@ -7,10 +7,14 @@ This page lists the goals for Milestone M1. Milestone M1 will cause a release ve
 - [ ] Add function `getInstructor(email)` to return details of the instructor matching the given email: return all fields in the table
 - [ ] Fix known issues in `getInstucrorInfo.sql`
 - [ ] Make `humanizeStudentData.sql` usable: does not have to be perfect
-- [ ] Create DB user `GB_WebServer`
+- [ ] Create a script `initializeDB.sql` or `initializeDB.psql` 
+   - Create the `Gradebook` schema
+   - Create table schemas
+   - Populate reference data: for example, _Season_
+   - Create a DB user `GB_WebApp`
 
 ## Web server
-- [ ] Create DB connections only as user `GB_WebServer`: use a fixed pwd; ignore any password received from client
+- [ ] Create DB connections only as user `GB_WebApp`: use a fixed pwd; ignore any password received from client
 - [ ] Change urls `year`, `season`, _etc_. to plural: `years`, `seasons`, _etc_.
 - [ ] respond to url `/login`: receives instructor email address and a pwd; returns result of executing the DB function `getInstructor(email)`
    - Return a response such as `login error` if email lookup fails 
