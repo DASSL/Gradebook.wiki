@@ -1,3 +1,5 @@
+This page lists the goals for Milestone M1. Milestone M1 will cause a release version `0.1.0`.
+
 ## Database
 
 - [ ] Add `Email` field to `Instructor` table: mark `UNIQUE`; permit `NULL`
@@ -8,7 +10,7 @@
 - [ ] Create DB user `GB_WebServer`
 
 ## Web server
-- [ ] Create DB connections only as user `GB_WebServer`: ignore any password received from client
+- [ ] Create DB connections only as user `GB_WebServer`: use a fixed pwd; ignore any password received from client
 - [ ] Change urls `year`, `season`, _etc_. to plural: `years`, `seasons`, _etc_.
 - [ ] respond to url `/login`: receives instructor email address and a pwd; returns result of executing the DB function `getInstructor(email)`
    - Return a response such as `login error` if email lookup fails 
