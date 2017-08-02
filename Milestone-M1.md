@@ -5,9 +5,10 @@ The tasks in this milestone are designed to make it easier to implement session 
 ## Database
 
 - [ ] Add `Email` field to `Instructor` table: mark `UNIQUE`; permit `NULL`
-- [ ] Develop an update script to set email address of some instructors (for demo purpose) 
-- [ ] Add function `getInstructor(email)` to return details of the instructor matching the given email: return all fields in the table
+- [ ] Develop an update script to set email address of some instructors (for demo purpose) in the Spring 2017 OpenClose CSV file (some CS, at least a couple non-CS)
+- [ ] Add function `getInstructor(email)` to return details of the instructor matching the given email: return all fields in the table (except email)
 - [ ] Fix known issues in `getInstucrorInfo.sql`
+   - Also rename functions `getYears`, `getSeasons`, _etc_. to `getInstructorYears`, `getInstructorSeasons`, _etc_.
 - [ ] Make `humanizeStudentData.sql` usable: does not have to be perfect
 - [ ] Create a script `initializeDB.sql` or `initializeDB.psql` 
    - Create a database named `Gradebook`
