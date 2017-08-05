@@ -46,6 +46,7 @@ The tasks in this milestone are designed to make it easier to implement session 
 - [ ] It will be nice if the attendance code `P` can be selectively blanked out at user's discretion
    - Perhaps it is better to do this on the server where the table is constructed, but that would require a round-trip just to show/not the cell content
    - Perhaps for M1 we could just not show `P` but still show the too-tip `Present` in such a cell: this could be done either on the server (less development effort as of now) or on the client
+   - I feel we will eventually want do this on the client with CSS
 - [ ] Add a tab `Roster` as the first tab and a tab `About` as the last tab
    - The `Roster` tab does not have to show anything yet
    - The `About` tab could probably instead be a link somewhere in the banner, but a tab is good start. We should show appropriate text (perhaps something derived from the README) when the tab is selected. This tab should be enabled always.
