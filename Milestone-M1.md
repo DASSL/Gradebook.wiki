@@ -44,4 +44,4 @@ The tasks in this milestone are designed to make it easier to implement session 
 - It will be nice if the instructor name is shown in the banner after successful login
 - Add a tab `Roster` as the first tab and a tab `About` as the last tab
    - The `Roster` tab does not have to show anything yet
-   - The `About` tab could probably instead be a link somewhere in the banner, but a tab is good start. We should have it and show appropriate text (perhaps something derived from the README).
+   - The `About` tab could probably instead be a link somewhere in the banner, but a tab is good start. We should show appropriate text (perhaps something derived from the README) when the tab is selected. This tab should be enabled always.
