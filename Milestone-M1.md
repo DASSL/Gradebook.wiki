@@ -22,6 +22,7 @@ The tasks in this milestone are designed to make it easier to implement session 
 - [ ] All urls which interact with the DB will continue to receive db connection params: host, port, db name, db user, db user's pwd
 - [ ] Respond to url `/login`: receives instructor email address; returns result of executing the DB function `getInstructor(email)`
    - Return a response such as `login error` and an appropriate return code if email lookup fails 
+- [ ] Associate a tool-tip with each Attendance cell so that hovering over a cell says what the cell content means: `X` means `Excused`, `E` means `Explained`, and so on. See the sample Gradebook xlsx file for a legend of the codes.
 
 ## Web client
 
@@ -42,6 +43,9 @@ The tasks in this milestone are designed to make it easier to implement session 
    - There is the issue of whether the filter fields should be same for all data tabs or one per tab, but we don't have to decide that now
    - It is possible to split the current index.html into two pages, but that is easier after server sessions are added
 - [ ] It will be nice if the instructor name is shown in the banner after successful login
+- [ ] It will be nice if the attendance code `P` can be selectively blanked out at user's discretion
+   - Perhaps it is better to do this on the server where the table is constructed, but that would require a round-trip just to show/not the cell content
+   - Perhaps for M1 we could just not show `P` but still show the too-tip `Present` in such a cell: this could be done either on the server (less development effort as of now) or on the client
 - [ ] Add a tab `Roster` as the first tab and a tab `About` as the last tab
    - The `Roster` tab does not have to show anything yet
    - The `About` tab could probably instead be a link somewhere in the banner, but a tab is good start. We should show appropriate text (perhaps something derived from the README) when the tab is selected. This tab should be enabled always.
