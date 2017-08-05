@@ -4,7 +4,7 @@ The tasks in this milestone are designed to make it easier to implement session 
 
 ## Database
 
-- [x] Add `Email` field to `Instructor` table: mark `UNIQUE`; permit `NULL`
+- [ ] Add `Email` field to `Instructor` table: mark `UNIQUE`; permit `NULL`
 - [ ] Develop an update script to set email address of some instructors (for demo purpose) in the Spring 2017 OpenClose CSV file (some CS, at least a couple non-CS)
 - [ ] Add function `getInstructor(email)` to return details of the instructor matching the given email: return all fields in the table (except email)
 - [ ] Fix known issues in `getInstucrorInfo.sql`
