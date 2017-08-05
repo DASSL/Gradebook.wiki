@@ -32,8 +32,8 @@ The tasks in this milestone are designed to make it easier to implement session 
    - Password will be used as DB password for the DB username
    - Instructor e-mail will be used to assert instructor exists
 - [ ] When `Login` button is activated, invoke the server url `/login` and pass the e-mail address
-   - All interactions with the server, which will in turn require the server to interact with the DB, will continue to send all DB fields
-- [ ] It will be nice if the _DB fields_--host, port, DB, DB username--are not always visible
+   - All interactions with the server, which will in turn require the server to interact with the DB, will continue to send all _DB fields_ (host, port, DB, DB username)
+- [ ] It will be nice if the DB fields are not always visible
    - Those fields (will) have defaults anyway
    - Maybe a `+`, `more`, `>>` or other such text next to the pwd field can cause those fields to be shown
 - [ ] It will be nice if only relevant fields are displayed at any time
@@ -42,3 +42,6 @@ The tasks in this milestone are designed to make it easier to implement session 
    - There is the issue of whether the filter fields should be same for all data tabs or one per tab, but we don't have to decide that now
    - It is possible to split the current index.html into two pages, but that is easier after server sessions are added
 - It will be nice if the instructor name is shown in the banner after successful login
+- Add a tab `Roster` as the first tab and a tab `About` as the last tab
+   - The `Roster` tab does not have to show anything yet
+   - The `About` tab could probably instead be a link somewhere in the banner, but a tab is good start. We should have it and show appropriate text (perhaps something derived from the README).
