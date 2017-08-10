@@ -9,7 +9,7 @@ The tasks are designed to make it easier to implement session management, connec
 - [ ] Add function `getInstructor(email)` to return details of the instructor matching the given email: return all fields in the table (except email) -- **Murthy**
 - [ ] Fix known issues in `getInstructorInfo.sql`
 - [ ] Rename functions `getYears`, `getSeasons`, _etc_. to `getInstructorYears`, `getInstructorSeasons`, _etc_.
-- [ ] Make `humanizeStudentData.sql` usable: does not have to be perfect
+- [ ] Fix known issues in `humanizeStudentData.sql`: does not have to be perfect
 - [ ] Create a script `initializeDB.sql` or `initializeDB.psql` 
    - Create a database named `Gradebook`
    - Create the `Gradebook` schema
