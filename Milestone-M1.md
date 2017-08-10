@@ -1,4 +1,4 @@
-This page lists the goals for Milestone M1. Tasks completed in this milestone contribute to release/version `0.1.0`.
+This page lists the goals and tasks for Milestone M1. Tasks completed in this milestone contribute to release/version `0.1.0`.
 
 The tasks in this milestone are designed to make it easier to implement session management, connection pooling, and multi-tenancy in future milestones.
 
