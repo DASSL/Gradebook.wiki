@@ -5,10 +5,10 @@ The tasks in this milestone are designed to make it easier to implement session 
 ## Database
 
 - [ ] Add `Email` field to `Instructor` table: mark `UNIQUE`; permit `NULL`
-- [ ] Develop an update script to set email address of some instructors (for demo purpose) in the Spring 2017 OpenClose CSV file (some CS, at least a couple non-CS)
+- [x] Develop an update script to set email address of some instructors (for demo purpose) in the Spring 2017 OpenClose CSV file (some CS, at least a couple non-CS)
 - [ ] Add function `getInstructor(email)` to return details of the instructor matching the given email: return all fields in the table (except email)
-- [ ] Fix known issues in `getInstucrorInfo.sql`
-   - Also rename functions `getYears`, `getSeasons`, _etc_. to `getInstructorYears`, `getInstructorSeasons`, _etc_.
+- [ ] Fix known issues in `getInstructorInfo.sql`
+- [ ] Rename functions `getYears`, `getSeasons`, _etc_. to `getInstructorYears`, `getInstructorSeasons`, _etc_.
 - [ ] Make `humanizeStudentData.sql` usable: does not have to be perfect
 - [ ] Create a script `initializeDB.sql` or `initializeDB.psql` 
    - Create a database named `Gradebook`
@@ -52,5 +52,5 @@ The tasks in this milestone are designed to make it easier to implement session 
    - The `About` tab could probably instead be a link somewhere in the banner, but a tab is good start. We should show appropriate text (perhaps something derived from the README) when the tab is selected. This tab should be enabled always.
 
 ## Documentation
-- [ ] README
+- [ ] README: does not have to be elaborate
 - [ ] License
