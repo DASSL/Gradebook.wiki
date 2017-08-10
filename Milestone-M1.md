@@ -4,9 +4,9 @@ The tasks are designed to make it easier to implement session management, connec
 
 ## Database
 
-- [ ] Add `Email` field to `Instructor` table: mark `UNIQUE`; permit `NULL`
-- [x] Develop an update script to set email address of some instructors (for demo purpose) in the Spring 2017 OpenClose CSV file (some CS, at least a couple non-CS)
-- [ ] Add function `getInstructor(email)` to return details of the instructor matching the given email: return all fields in the table (except email)
+- [ ] Add `Email` field to `Instructor` table: mark `UNIQUE`; permit `NULL` -- **Murthy**
+- [x] Develop an update script to set email address of some instructors (for demo purpose) in the Spring 2017 OpenClose CSV file (some CS, at least a couple non-CS) -- **Murthy**
+- [ ] Add function `getInstructor(email)` to return details of the instructor matching the given email: return all fields in the table (except email) -- **Murthy**
 - [ ] Fix known issues in `getInstructorInfo.sql`
 - [ ] Rename functions `getYears`, `getSeasons`, _etc_. to `getInstructorYears`, `getInstructorSeasons`, _etc_.
 - [ ] Make `humanizeStudentData.sql` usable: does not have to be perfect
