@@ -26,15 +26,15 @@ The tasks are designed to make it easier to implement session management, connec
 
 ## Web client
 
-- [ ] Set default database name to `Gradebook`
-- [ ] Change label `Username` to `DB Username`
-- [ ] Set default DB user name to `GB_WebApp`
-- [ ] Change login to accept instructor e-mail and a password: together called _login fields_
+- [ ] Set default database name to `Gradebook` -- **Figueroa**
+- [ ] Change label `Username` to `DB Username` -- **Figueroa**
+- [ ] Set default DB user name to `GB_WebApp` -- **Figueroa**
+- [ ] Change login to accept instructor e-mail and a password: together called _login fields_ -- **Figueroa**
    - Password will be used as DB password for the DB username
    - Instructor e-mail will be used to assert instructor exists
-- [ ] When `Login` button is activated, invoke the server url `/login` and pass the e-mail address
+- [ ] When `Login` button is activated, invoke the server url `/login` and pass the e-mail address -- **Figueroa**
    - All interactions with the server, which will in turn require the server to interact with the DB, will continue to send all _DB fields_ (host, port, DB, DB username)
-- [ ] It will be nice if the DB fields are not always visible
+- [ ] It will be nice if the DB fields are not always visible -- **Figueroa**
    - Those fields (will) have defaults anyway
    - Maybe a `+`, `more`, `>>` or other such text next to the pwd field can cause those fields to be shown
 - [ ] It will be nice if only relevant fields are displayed at any time
