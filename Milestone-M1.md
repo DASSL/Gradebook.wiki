@@ -29,7 +29,7 @@ The tasks are designed to make it easier to implement session management, connec
 - [x] Set default database name to `Gradebook` -- **Figueroa**
 - [x] Change label `Username` to `DB Username` -- **Figueroa**
 - [x] Set default DB user name to `GB_WebApp` -- **Figueroa**
-- [ ] Change login to accept instructor e-mail and a password: together called _login fields_ -- **Figueroa**
+- [x] Change login to accept instructor e-mail and a password: together called _login fields_ -- **Figueroa**
    - Password will be used as DB password for the DB username
    - Instructor e-mail will be used to assert instructor exists
 - [ ] When `Login` button is activated, invoke the server url `/login` and pass the e-mail address -- **Figueroa**
