@@ -18,7 +18,7 @@ The tasks are designed to make it easier to implement session management, connec
    - Create a DB user `GB_WebApp`
 
 ## Web server
-- [ ] Change urls `year`, `season`, _etc_. to plural: `years`, `seasons`, _etc_.  --**Rollo**
+- [x] Change urls `year`, `season`, _etc_. to plural: `years`, `seasons`, _etc_.  --**Rollo**
 - [ ] All urls which interact with the DB will continue to receive db connection params: host, port, db name, db user, db user's pwd --**Rollo**
 - [ ] Respond to url `/login`: receives instructor email address; returns result of executing the DB function `getInstructor(email)` as a JSON object --**Rollo**
    - Return a response such as `login error` and an appropriate return code if email lookup fails 
