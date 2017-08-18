@@ -19,7 +19,7 @@ The tasks are designed to make it easier to implement session management, connec
 
 ## Web server
 - [x] Change urls `year`, `season`, _etc_. to plural: `years`, `seasons`, _etc_.  --**Rollo**
-- [ ] All urls which interact with the DB will continue to receive db connection params: host, port, db name, db user, db user's pwd --**Rollo**
+- [x] All urls which interact with the DB will continue to receive db connection params: host, port, db name, db user, db user's pwd --**Rollo**
 - [x] Respond to url `/login`: receives instructor email address; returns result of executing the DB function `getInstructor(email)` as a JSON object --**Rollo**
    - Return a response such as `login error` and an appropriate return code if email lookup fails 
 - [ ] Associate a tool-tip with each Attendance cell so that hovering over a cell says what the cell content means: `X` means `Excused`, `E` means `Explained`, and so on. See the sample Gradebook xlsx file for a legend of the codes. --**Rollo**
