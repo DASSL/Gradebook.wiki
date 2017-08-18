@@ -38,11 +38,11 @@ The tasks are designed to make it easier to implement session management, connec
    - Those fields (will) have defaults anyway
    - Maybe a `+`, `more`, `>>` or other such text next to the pwd field can cause those fields to be shown
 - [ ] It will be nice if only relevant fields are displayed at any time -- **Figueroa**
-   - Initially show only login fields
-   - After login, hide login fields and show `Year`,  `Season` and other _filter fields_
-   - There is the issue of whether the filter fields should be same for all data tabs or one per tab, but we don't have to decide that now
+   - [x] Initially show only login fields
+   - [x] After login, hide login fields and show `Year`,  `Season` and other _filter fields_
+   - [ ] There is the issue of whether the filter fields should be same for all data tabs or one per tab, but we don't have to decide that now
    - It is possible to split the current index.html into two pages, but that is easier after server sessions are added
-- [ ] It will be nice if the instructor name is shown in the banner after successful login -- **Figueroa**
+- [X] It will be nice if the instructor name is shown in the banner after successful login -- **Figueroa**
 - [ ] It will be nice if the attendance code `P` can be selectively blanked out at user's discretion
    - Perhaps it is better to do this on the server where the table is constructed, but that would require a round-trip just to show/not the cell content
    - Perhaps for M1 we could just not show `P` but still show the too-tip `Present` in such a cell: this could be done either on the server (less development effort as of now) or on the client
