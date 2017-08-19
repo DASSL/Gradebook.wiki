@@ -20,7 +20,7 @@ The tasks are designed to make it easier to implement session management, connec
 ## Database Import
 
 - [ ] Verify OpenClose import procedure works
-- [ ] Verify roster import procedure works
+- [ ] Verify roster import procedure works -- **Murthy**
 - [ ] Add sample attendance data, and the script to import the sample, to directory `/tests/data/attendance/`
 - [ ] Verify attendance import procedure works
 
