@@ -21,7 +21,7 @@ The tasks are designed to make it easier to implement session management, connec
 
 - [ ] Verify/fix OpenClose import procedure
 - [ ] Verify/fix roster import procedure -- **Murthy**
-- [ ] Add sample attendance data, and the script to import the sample, to directory `/tests/data/attendance/` -- **Figueroa**
+- [x] Add sample attendance data, and the script to import the sample, to directory `/tests/data/attendance/` -- **Figueroa**
 - [ ] Verify/fix attendance import procedure -- **Figueroa**
 
 ## Web server
