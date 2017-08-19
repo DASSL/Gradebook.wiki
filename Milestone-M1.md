@@ -10,13 +10,19 @@ The tasks are designed to make it easier to implement session management, connec
 - [ ] Fix known issues in `getInstructorInfo.sql` -- **Murthy**
 - [ ] Rename functions `getYears`, `getSeasons`, _etc_. to `getInstructorYears`, `getInstructorSeasons`, _etc_. -- **Murthy**
 - [ ] Fix known issues in `humanizeStudentData.sql`: does not have to be perfect -- **Murthy**
-- [ ] Add sample attendance data, and the script to import the sample, to directory `/tests/data/attendance/`
 - [ ] Create a script `initializeDB.sql` or `initializeDB.psql` 
    - Create a database named `Gradebook`
    - Create the `Gradebook` schema
    - Create table schemas
    - Populate reference data: for example, `Season`
    - Create a DB user `GB_WebApp`
+
+## Database Import
+
+- [ ] Verify OpenClose import procedure works
+- [ ] Verify roster import procedure works
+- [ ] Add sample attendance data, and the script to import the sample, to directory `/tests/data/attendance/`
+- [ ] Verify attendance import procedure works
 
 ## Web server
 - [x] Change urls `year`, `season`, _etc_. to plural: `years`, `seasons`, _etc_.  --**Rollo**
