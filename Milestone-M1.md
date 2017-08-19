@@ -19,10 +19,10 @@ The tasks are designed to make it easier to implement session management, connec
 
 ## Database Import
 
-- [ ] Verify OpenClose import procedure works
-- [ ] Verify roster import procedure works -- **Murthy**
+- [ ] Verify/fix OpenClose import procedure
+- [ ] Verify/fix roster import procedure -- **Murthy**
 - [ ] Add sample attendance data, and the script to import the sample, to directory `/tests/data/attendance/`
-- [ ] Verify attendance import procedure works
+- [ ] Verify/fix attendance import procedure
 
 ## Web server
 - [x] Change urls `year`, `season`, _etc_. to plural: `years`, `seasons`, _etc_.  --**Rollo**
