@@ -22,7 +22,7 @@ The tasks are designed to make it easier to implement session management, connec
 - [ ] Verify/fix OpenClose import procedure
 - [ ] Verify/fix roster import procedure -- **Murthy**
 - [x] Add sample attendance data, and the script to import the sample, to directory `/tests/data/attendance/` -- **Figueroa**
-- [ ] Verify/fix attendance import procedure -- **Figueroa**
+- [ ] Verify/fix attendance import procedure -- **Figueroa** - [Pending PR #47](https://github.com/DASSL/Gradebook/pull/47)
 
 ## Web server
 - [x] Change urls `year`, `season`, _etc_. to plural: `years`, `seasons`, _etc_.  --**Rollo**
