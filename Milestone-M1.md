@@ -20,7 +20,7 @@ The tasks are designed to make it easier to implement session management, connec
 ## Database Import
 
 - [ ] Verify/fix OpenClose import procedure
-   - See [Issue 37](https://github.com/DASSL/Gradebook/issues/37) for details
+   - See Issues [13](https://github.com/DASSL/Gradebook/issues/13) and [37](https://github.com/DASSL/Gradebook/issues/37) 
 - [ ] Verify/fix roster import procedure -- **Murthy**
 - [x] Add sample attendance data, and the script to import the sample, to directory `/tests/data/attendance/` -- **Figueroa**
 - [ ] Verify/fix attendance import procedure -- **Figueroa** - [Pending PR #47](https://github.com/DASSL/Gradebook/pull/47)
