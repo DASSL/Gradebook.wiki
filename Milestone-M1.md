@@ -7,9 +7,9 @@ The tasks are designed to make it easier to implement session management, connec
 - [x] Add `Email` field to `Instructor` table: mark `UNIQUE`; permit `NULL` -- **Murthy**
 - [x] Develop an update script to set email address of some instructors (for demo purpose) in the Spring 2017 OpenClose CSV file (some CS, at least a couple non-CS) -- **Murthy**
 - [x] Add function `getInstructor(email)` to return details of the instructor matching the given email: return all fields in the table (except email) -- **Murthy**
-- [ ] Fix known issues in `getInstructorInfo.sql` -- **Murthy**
-- [ ] Rename functions `getYears`, `getSeasons`, _etc_. to `getInstructorYears`, `getInstructorSeasons`, _etc_. -- **Murthy**
-- [ ] Fix known issues in `humanizeStudentData.sql`: does not have to be perfect -- **Murthy**
+- [x] Fix known issues in `getInstructorInfo.sql` -- **Murthy**
+- [x] Rename functions `getYears`, `getSeasons`, _etc_. to `getInstructorYears`, `getInstructorSeasons`, _etc_. -- **Murthy**
+- [x] Fix known issues in `humanizeStudentData.sql`: does not have to be perfect -- **Murthy**
 - [ ] Create a script `initializeDB.sql` or `initializeDB.psql` 
    - Create a database named `Gradebook`
    - Create the `Gradebook` schema
@@ -30,6 +30,12 @@ The tasks are designed to make it easier to implement session management, connec
 - [x] Respond to url `/login`: receives instructor email address; returns result of executing the DB function `getInstructor(email)` as a JSON object --**Rollo**
    - Return a response such as `login error` and an appropriate return code if email lookup fails 
 - [ ] Associate a tool-tip with each Attendance cell so that hovering over a cell says what the cell content means: `X` means `Excused`, `E` means `Explained`, and so on. See the sample Gradebook xlsx file for a legend of the codes. --**Rollo**
+   - Actually, use a `SELECT` query over the table `AttendanceStatus` to get the translations
+- [ ] It will be nice if columns in the Attendance table have a thin left border in cells directly under the Month name: the borders create a visual separation between entries in each month
+- [ ] Add a simple README describing what needs to be installed to run the server
+  - No need to describe how to install node.js; just ask to install `node.js` and link
+  - List the modules that need to be installed with links
+  - List the exact `npm install...` commands to execute
 
 ## Web client
 
