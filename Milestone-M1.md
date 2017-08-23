@@ -10,7 +10,7 @@ The tasks are designed to make it easier to implement session management, connec
 - [x] Fix known issues in `getInstructorInfo.sql` -- **Murthy**
 - [x] Rename functions `getYears`, `getSeasons`, _etc_. to `getInstructorYears`, `getInstructorSeasons`, _etc_. -- **Murthy**
 - [x] Fix known issues in `humanizeStudentData.sql`: does not have to be perfect -- **Murthy**
-- [ ] Create a script `initializeDB.sql` or `initializeDB.psql` 
+- [ ] Create a script `initializeDB.sql` or `initializeDB.psql` -- **Murthy**
    - Create a database named `Gradebook`
    - Create the `Gradebook` schema
    - Create table schemas
@@ -21,7 +21,7 @@ The tasks are designed to make it easier to implement session management, connec
 
 - [ ] Verify/fix OpenClose import procedure
    - See Issues [13](https://github.com/DASSL/Gradebook/issues/13) and [37](https://github.com/DASSL/Gradebook/issues/37) 
-- [ ] Verify/fix roster import procedure -- **Murthy**
+- [x] Verify/fix roster import procedure -- **Murthy**
 - [x] Add sample attendance data, and the script to import the sample, to directory `/tests/data/attendance/` -- **Figueroa**
 - [ ] Verify/fix attendance import procedure -- **Figueroa** - [Pending PR #47](https://github.com/DASSL/Gradebook/pull/47)
 
@@ -68,5 +68,5 @@ The tasks are designed to make it easier to implement session management, connec
    - The error messages should also avoid using JavaScript's `alert()` facility, since its behavior is not predictable and usually does not fit in with the rest of the web page.
 
 ## Documentation
-- [ ] README: does not have to be elaborate
-- [ ] License
+- [x] README: does not have to be elaborate -- **Murthy**
+- [x] License -- **Murthy**
