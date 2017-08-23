@@ -23,7 +23,7 @@ The tasks are designed to make it easier to implement session management, connec
    - See Issues [13](https://github.com/DASSL/Gradebook/issues/13) and [37](https://github.com/DASSL/Gradebook/issues/37) 
 - [x] Verify/fix roster import procedure -- **Murthy**
 - [x] Add sample attendance data, and the script to import the sample, to directory `/tests/data/attendance/` -- **Figueroa**
-- [ ] Verify/fix attendance import procedure -- **Figueroa** - [Pending PR #47](https://github.com/DASSL/Gradebook/pull/47)
+- [x] Verify/fix attendance import procedure -- **Figueroa**
 
 ## Web server
 - [x] Change urls `year`, `season`, _etc_. to plural: `years`, `seasons`, _etc_.  --**Rollo**
@@ -48,7 +48,7 @@ The tasks are designed to make it easier to implement session management, connec
    - Instructor e-mail will be used to assert instructor exists
 - [x] When `Login` button is activated, invoke the server url `/login` and pass the e-mail address -- **Figueroa**
    - All interactions with the server, which will in turn require the server to interact with the DB, will continue to send all _DB fields_ (host, port, DB, DB username)
-- [ ] It will be nice if the DB fields are not always visible -- **Figueroa**
+- [ ] It will be nice if the DB fields are not always visible -- **Figueroa** - Implemented in branch `client-tasks2-M1`
    - Those fields (will) have defaults anyway
    - Maybe a `+`, `more`, `>>` or other such text next to the pwd field can cause those fields to be shown
 - [ ] It will be nice if only relevant fields are displayed at any time -- **Figueroa**
