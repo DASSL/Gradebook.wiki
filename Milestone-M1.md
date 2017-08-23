@@ -32,8 +32,8 @@ The tasks are designed to make it easier to implement session management, connec
    - Return a response such as `login error` and an appropriate return code if email lookup fails 
 - [ ] Associate a tool-tip with each Attendance cell so that hovering over a cell says what the cell content means: `X` means `Excused`, `E` means `Explained`, and so on. See the sample Gradebook xlsx file for a legend of the codes. --**Rollo**
    - Actually, use a `SELECT` query over the table `AttendanceStatus` to get the translations
-- [ ] It will be nice if columns in the Attendance table have a thin left border in cells directly under the Month name: the borders create a visual separation between entries in each month
-- [ ] Add a simple README describing what needs to be installed to run the server
+- [ ] It will be nice if columns in the Attendance table have a thin left border in cells directly under the Month name: the borders create a visual separation between entries in each month --**Rollo**
+- [ ] Add a simple README describing what needs to be installed to run the server --**Rollo**
   - No need to describe how to install node.js; just ask to install `node.js` and link
   - List the modules that need to be installed with links
   - List the exact `npm install...` commands to execute
