@@ -63,7 +63,7 @@ The tasks are designed to make it easier to implement session management, connec
 - [x] Add a tab `Roster` as the first tab and a tab `About` as the last tab -- **Figueroa**
    - The `Roster` tab does not have to show anything yet
    - The `About` tab could probably instead be a link somewhere in the banner, but a tab is good start. We should show appropriate text (perhaps something derived from the README) when the tab is selected. This tab should be enabled always.
-- [ ] Check all error messages and update them where necessary to give correct information about the cause of an error, without compromising system security. -- **Figueroa** - Implemented in branch `client-tasks2-M1`
+- [ ] Check all error messages and update them where necessary to give correct information about the cause of an error, without compromising system security. -- **Figueroa** - Partially implemented in branch `client-tasks2-M1`
    - The error messages should also avoid using JavaScript's `alert()` facility, since its behavior is not predictable and usually does not fit in with the rest of the web page.
 
 ## Documentation
