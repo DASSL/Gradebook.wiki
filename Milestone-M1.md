@@ -10,12 +10,11 @@ The tasks are designed to make it easier to implement session management, connec
 - [x] Fix known issues in `getInstructorInfo.sql` -- **Murthy**
 - [x] Rename functions `getYears`, `getSeasons`, _etc_. to `getInstructorYears`, `getInstructorSeasons`, _etc_. -- **Murthy**
 - [x] Fix known issues in `humanizeStudentData.sql`: does not have to be perfect -- **Murthy**
-- [ ] Create a script `initializeDB.sql` or `initializeDB.psql` -- **Murthy**
-   - Create a database named `Gradebook`
+- [x] Create a script `initializeDB.sql` or `initializeDB.psql` -- **Murthy**
    - Create the `Gradebook` schema
    - Create table schemas
    - Populate reference data: for example, `Season`
-   - Create a DB user `GB_WebApp`
+   - Create a DB user `GB_WebApp` -- **Pending**
 
 ## Database Import
 
