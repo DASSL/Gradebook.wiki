@@ -47,23 +47,23 @@ The tasks are designed to make it easier to implement session management, connec
    - Instructor e-mail will be used to assert instructor exists
 - [x] When `Login` button is activated, invoke the server url `/login` and pass the e-mail address -- **Figueroa**
    - All interactions with the server, which will in turn require the server to interact with the DB, will continue to send all _DB fields_ (host, port, DB, DB username)
-- [ ] It will be nice if the DB fields are not always visible -- **Figueroa** - Implemented in branch `client-tasks2-M1`
+- [ ] It will be nice if the DB fields are not always visible -- **Figueroa** - Pending [Pull Request 57](https://github.com/DASSL/Gradebook/pull/57)
    - Those fields (will) have defaults anyway
    - Maybe a `+`, `more`, `>>` or other such text next to the pwd field can cause those fields to be shown
-- [ ] It will be nice if only relevant fields are displayed at any time -- **Figueroa**
+- [ ] It will be nice if only relevant fields are displayed at any time -- **Figueroa** - Pending [Pull Request 57](https://github.com/DASSL/Gradebook/pull/57)
    - [x] Initially show only login fields
    - [x] After login, hide login fields and show `Year`,  `Season` and other _filter fields_
-   - [ ] There is the issue of whether the filter fields should be same for all data tabs or one per tab, but we don't have to decide that now
+   - There is the issue of whether the filter fields should be same for all data tabs or one per tab, but we don't have to decide that now
    - It is possible to split the current index.html into two pages, but that is easier after server sessions are added
 - [X] It will be nice if the instructor name is shown in the banner after successful login -- **Figueroa**
-- [ ] It will be nice if the attendance code `P` can be selectively blanked out at user's discretion -- **Figueroa** - Implemented in branch `client-tasks2-M1`
+- [ ] It will be nice if the attendance code `P` can be selectively blanked out at user's discretion -- **Figueroa** - Pending [Pull Request 57](https://github.com/DASSL/Gradebook/pull/57)
    - Perhaps it is better to do this on the server where the table is constructed, but that would require a round-trip just to show/not the cell content
    - Perhaps for M1 we could just not show `P` but still show the too-tip `Present` in such a cell: this could be done either on the server (less development effort as of now) or on the client
    - I feel we will eventually want do this on the client with CSS
 - [x] Add a tab `Roster` as the first tab and a tab `About` as the last tab -- **Figueroa**
    - The `Roster` tab does not have to show anything yet
    - The `About` tab could probably instead be a link somewhere in the banner, but a tab is good start. We should show appropriate text (perhaps something derived from the README) when the tab is selected. This tab should be enabled always.
-- [ ] Check all error messages and update them where necessary to give correct information about the cause of an error, without compromising system security. -- **Figueroa** - Partially implemented in branch `client-tasks2-M1`
+- [ ] Check all error messages and update them where necessary to give correct information about the cause of an error, without compromising system security. -- **Figueroa** - Pending [Pull Request 57](https://github.com/DASSL/Gradebook/pull/57)
    - The error messages should also avoid using JavaScript's `alert()` facility, since its behavior is not predictable and usually does not fit in with the rest of the web page.
 
 ## Documentation
